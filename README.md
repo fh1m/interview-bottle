@@ -238,3 +238,8 @@ host: see the [TF2 Object Detection API install guide](https://github.com/tensor
   proof that a particular smaller fine-tuning run has one uniquely correct rate.
 - [The evaluator](firstbottle/evaluate.py): the actual AP interpolation,
   score cutoffs, box matching and RGB water transform used here.
+
+
+## Licence
+
+[MIT](LICENSE) for the code and the words. The bottle photographs came from a public dataset, and the detector started from TensorFlow's SSD MobileNet, so those keep their own licences.
